@@ -1,4 +1,4 @@
-package com.icodi;
+com.lamah
 
 public interface Coffee {
     double getCost();

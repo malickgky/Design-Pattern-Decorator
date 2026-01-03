@@ -1,4 +1,4 @@
-package com.icodi;
+com.lamah
 
 public class SimpleCoffee implements Coffee {
 
